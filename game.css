@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+h1{
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+   background-color: #081b31;
+}
+button{
+    height: 6rem;
+    width: 6rem;
+    border-radius: 3rem;
+    cursor: pointer;
+    background-color: rgb(170, 226, 31);
+    font-size: 1.2;
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 10rem;
+    margin-top: 5rem;
+}
+.choice:hover{
+    opacity: 2;
+    cursor: pointer;
+    border:3px, #081b31;
+}
+button:hover{
+    background-color: #EEEB18;
+    border: 2px solid brown;
+    box-shadow: 25px,25px,25px;
+    border: 3px solid;
+}
+.score-board{
+   display: flex;
+   justify-content: center;
+   gap: 5rem;
+   margin-top: 5rem;
+   font-size: 1.5rem;
+}
+.msg-container{
+    margin-top: 5rem;
+}
+#msg{
+    margin-top:5rem;
+    font-size: 2rem;
+    display: inline;
+    background-color: #081b31;
+    color: white;
+    padding: 2px 10px 2px 10px;
+    border-radius: 1rem;
+}
